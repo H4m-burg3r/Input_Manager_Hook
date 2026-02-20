@@ -9,16 +9,16 @@ class User_Input():
         self.normalized_y = 0
 
     def Input(self):
-        if Input.Is_Key_Down(Input.VK_W) == True:
+        if Input.Is_Key_Down(Input.KEY_CODE_W) == True:
             self.y = 1
-        elif Input.Is_Key_Down(Input.VK_S) == True:
+        elif Input.Is_Key_Down(Input.KEY_CODE_S) == True:
             self.y = -1
         else:
             self.y = 0
 
-        if Input.Is_Key_Down(Input.VK_D) == True:
+        if Input.Is_Key_Down(Input.KEY_CODE_D) == True:
             self.x = 1
-        elif Input.Is_Key_Down(Input.VK_A) == True:
+        elif Input.Is_Key_Down(Input.KEY_CODE_A) == True:
             self.x = -1
         else:
             self.x = 0
