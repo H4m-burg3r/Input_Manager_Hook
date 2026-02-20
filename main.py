@@ -20,5 +20,3 @@ while running:
         running = FixedUpdate()
         
         fixed_timer -= fixed_delta_time
-
-    
