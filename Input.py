@@ -9,7 +9,7 @@ MOUSE_KEY_CODE_SIDE_1 = 0x06
 #----------------
 #Windows VK Codes for General keys
 #----------------
-
+KEY_CODE_ESCAPE = 0x1B
 #----------------
 #Windows VK Codes for 0-9
 #----------------
@@ -65,8 +65,6 @@ KEY_CODE_NUMPAD_6 = 0x66
 KEY_CODE_NUMPAD_7 = 0x67
 KEY_CODE_NUMPAD_8 = 0x68
 KEY_CODE_NUMPAD_9 = 0x69
-
-VK_ESC = 0x1B
 
 user32 = ctypes.windll.user32
 
