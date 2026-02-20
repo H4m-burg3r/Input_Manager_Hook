@@ -1,4 +1,5 @@
 import ctypes
+from ctypes import wintypes
 #Windows VK Codes for Mousebuttons
 #----------------
 MOUSE_KEY_CODE_LEFT = 0x01
@@ -69,4 +70,4 @@ KEY_CODE_NUMPAD_9 = 0x69
 user32 = ctypes.windll.user32
 
 def Is_Key_Down(_vk_code_):
-    return user32.GetAsyncKeyState(_vk_code_) & 0x8000 != 0
+    return user32.GetAsyncKeyState(_vk_code_) & 0x8000 != False
