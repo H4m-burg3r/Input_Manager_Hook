@@ -23,17 +23,40 @@ Hook = Input.Init_Hook()
 #Functions
 #-------------
 def Fixed_Update() -> bool:
-    if Input.Is_Key_Pressed(Input.KEY_CODE_SHIFT_LEFT):
-         print("L_SHIFT is pressed")
+    global current
+    global max_
+
+    if Input.Is_Key_Down(Input.KEY_CODE_SHIFT_LEFT):
+        current = Change_State(True, current, max_)
+        print(current)
 
     if Input.Is_Key_Down(Input.KEY_CODE_SHIFT_RIGHT):
-        print("R_SHIFT was pressed")
+        current = Change_State(False, current, max_)
+        print(current)
 
     if Input.Is_Key_Pressed(Input.KEY_CODE_ESCAPE):
         Input.End_Loop(Hook)
         return False
 
     return True
+
+current = 0
+max_ = 4
+
+def Change_State( _increase_ : bool, _current_ : int, _max_ : int):
+    if _increase_ == True:
+        _current_ += 1
+                
+    else:            
+        _current_ -= 1
+
+    if _current_ == _max_ + 1:
+        _current_ = 0
+    elif _current_ == -1:
+        _current_ =  _max_
+
+    return _current_
+    
 
 while running:
     delta_time = time.time() - last_time
