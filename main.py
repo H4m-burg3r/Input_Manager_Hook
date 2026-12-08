@@ -14,7 +14,6 @@ fixed_delta_time = 1/100
 #Loop Variables
 #-------------
 running = True
-
 #-------------
 #Input
 #-------------
